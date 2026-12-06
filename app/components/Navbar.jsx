@@ -24,7 +24,7 @@ const NAV_ITEMS = [
     position: "astro",
     img: "/astro-reading.png",
   },
-  { label: "Yoga", href: "/yoga", position: "yoga", img: "/yoga.png" },
+  // { label: "Yoga", href: "/yoga", position: "yoga", img: "/yoga.png" },
 ];
 
 const DROPDOWN_ITEMS = [
@@ -35,7 +35,7 @@ const DROPDOWN_ITEMS = [
     href: "/astro-reading",
     img: "/astro-reading.png",
   },
-  { label: "Yoga", href: "/yoga", img: "/yoga.png" },
+  // { label: "Yoga", href: "/yoga", img: "/yoga.png" },
 ];
 
 /* Home page — single nav, CSS handles mobile vs desktop */
