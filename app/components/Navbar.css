@@ -955,3 +955,21 @@ body.menu-open {
     padding-top: 2rem;
   }
 }
+
+/* ---- Hamburger: bigger on desktop only ---- */
+@media (min-width: 1025px) {
+  .navbar__toggle-line,
+  .navbar__toggle-line::before,
+  .navbar__toggle-line::after {
+    width: 30px;
+    height: 2px;
+  }
+
+  .navbar__toggle-line::before {
+    top: -9px;
+  }
+
+  .navbar__toggle-line::after {
+    top: 9px;
+  }
+}
